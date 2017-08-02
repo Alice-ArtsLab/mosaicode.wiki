@@ -1,7 +1,7 @@
 # Introdução
 
 **Início**
-* [Bem-vindo ao Mosaicode](https://github.com/Mosaicode/mosaicode/wiki)
+* [Bem-vindo ao Mosaicode](Bem-vindo-ao-Mosaicode!)
 * [O que é o Mosaicode](https://github.com/Mosaicode/mosaicode/wiki)
   * [Programação por blocos](https://github.com/Mosaicode/mosaicode/wiki)
   * [Gerador de código](https://github.com/Mosaicode/mosaicode/wiki)
