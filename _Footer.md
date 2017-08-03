@@ -1,1 +1,3 @@
-**Mosaicode: Image Processing and Computer Vision Automatic Programming Tool**
+# Mosaicode:
+ 
+**Image Processing and Computer Vision Automatic Programming Tool**
